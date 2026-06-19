@@ -11,7 +11,7 @@ function App() {
     >
       <img
         src="https://via.placeholder.com/150"
-        alt="John Doe"
+        alt="Sinchana M S"
         style={{
           borderRadius: "50%",
           width: "150px",
